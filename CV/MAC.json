@@ -379,6 +379,19 @@
           "name": "Adalab"
         },
         "finishDate": "2026-06-01"
+      },
+      {
+        "studyType": "certification",
+        "degreeAchieved": false,
+        "name": "Scrum Master",
+        "startDate": "2026-12-01",
+        "institution": {
+          "name": "Scrum Manager",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/14/c6a0a31c-ec20-4734-a9f9-fbbb1a7d4776_screenshot-2026-12-1.png",
+            "alt": "Screenshot 2026-12-14 110637.png"
+          }
+        }
       }
     ],
     "softSkills": [
