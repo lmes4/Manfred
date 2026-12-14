@@ -387,9 +387,10 @@
         "startDate": "2026-12-01",
         "institution": {
           "name": "Scrum Manager",
+          "URL": "https://scrummanager.com/website/c/verify-cert.php?code=6b1299ba8917f2.24101837",
           "image": {
-            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/14/c6a0a31c-ec20-4734-a9f9-fbbb1a7d4776_screenshot-2026-12-1.png",
-            "alt": "Screenshot 2026-12-14 110637.png"
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/14/1bfe4d33-11ec-4d73-addf-49226b14437c_screenshot-2026-12-1.png",
+            "alt": "Screenshot 2026-12-14 110758.png"
           }
         }
       }
